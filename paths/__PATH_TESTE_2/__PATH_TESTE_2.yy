@@ -1,0 +1,23 @@
+{
+  "$GMPath":"",
+  "%Name":"__PATH_TESTE_2",
+  "closed":true,
+  "kind":1,
+  "name":"__PATH_TESTE_2",
+  "parent":{
+    "name":"Inner",
+    "path":"folders/Scripts/Debug Tools/Path Inspector/Inner.yy",
+  },
+  "points":[
+    {"speed":100.0,"x":447.75,"y":317.99902,},
+    {"speed":100.0,"x":226.75,"y":426.99902,},
+    {"speed":100.0,"x":308.75,"y":298.99902,},
+    {"speed":100.0,"x":358.75,"y":213.99902,},
+    {"speed":100.0,"x":466.75,"y":93.99902,},
+    {"speed":100.0,"x":369.75,"y":297.99902,},
+    {"speed":100.0,"x":329.75,"y":128.99902,},
+  ],
+  "precision":4,
+  "resourceType":"GMPath",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,2 @@
+/// @desc Global Inspector
+DBGGlobalInspectorEnableDisable();
